@@ -5,4 +5,4 @@ Installing this plugin is not very hard.
 3. Start your server.
 4. Edit the generated *config.yml* ([default](https://github.com/poma123/PickupSpawners/blob/master/src/config.yml))
     * _Optional: Create a custom language file if you want to plugins/PickupSpawners/language folder, then set the `locale` option to the name of the custom language file (without '.yml' suffix) in the config!_
-5. Save to config and restart your server, and enjoy!
+5. Save the config and restart your server, and enjoy!
