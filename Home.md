@@ -1,3 +1,4 @@
+![](https://i.imgur.com/HRCUkxY.png)
 <p align="center">
 <b>Welcome to the PickupSpawners wiki!</b>
 </p>
