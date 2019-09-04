@@ -4,5 +4,5 @@ Installing this plugin is not very hard.
 2. Place `PickupSpawners.jar` to your plugins folder.
 3. Start your server.
 4. Edit the generated *config.yml* ([default](https://github.com/poma123/PickupSpawners/blob/master/src/main/resources/config.yml))
-    * _Optional: Create a custom language file if you want to plugins/PickupSpawners/language folder, then set the `locale` option to the name of the custom language file (without '.yml' suffix) in the config!_
+    * _Optional: Create a custom language file to plugins/PickupSpawners/language folder if you want, then set the `locale` option in `config.yml` to the filename of your custom language file (without '.yml' suffix)!_
 5. Save the config, restart the server and enjoy!
